@@ -1,0 +1,24 @@
+# Build outputs
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Test artifacts & large model weights
+output.wav
+*.tar.gz
